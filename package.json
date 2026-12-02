@@ -1,6 +1,6 @@
 {
   "name": "form-path-explainer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Offline form and JSON validation with precise field paths, schema preflight, and bounded JSONL streaming",
   "exports": {
